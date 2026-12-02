@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Randomized Shape-Art Canvas</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+</head>
+<body>
+
+    <div class="instructions">
+        <div style="color: #ffdee6; font-weight: 600;">Instructions:</div> Create randomized art with shapes!<br><br>
+        <div style="color: #ffdee6; font-weight: 600;">Generate Shapes (Key=1):</div> Randomly generates shapes on the canvas according to your preferred attribute settings.<br><br>
+        <div style="color: #ffdee6; font-weight: 600;">Record Canvas (Key=2):</div> Freezes the shapes currently on the canvas while allowing more shapes to be generated on top.<br><br>
+        <div style="color: #ffdee6; font-weight: 600;">Clear Canvas (Key=3):</div> Completely clears the canvas of all shapes.<br><br>
+        <div style="color: #ffdee6; font-weight: 600;">Save Canvas to Gallery (Key=4):</div> Saves the current canvas in the gallery. This does NOT clear the canvas.<br><br>
+        <div style="color: #ffdee6; font-weight: 600;">Clear Gallery (Key=5):</div> Erases all saved pieces in the gallery.<br><br>
+        <div style="color: #ffdee6; font-weight: 600;">!!! Scroll down to checkout the gallery !!!</div>
+    </div>
+
+    <section class="controls">
+
+        <!--SQUARE-->
+    <div class="shape">
+        <label for="square">Draw Squares</label>
+        <input type="checkbox" id="square" checked>
+        <br>
+        <label for="squareColor">Colors</label>
+        <select name="squareColor" id="squareColor">
+            <option value="Cherry Blossom">Cherry Blossom</option>
+            <option value="Blue Lagoon">Blue Lagoon</option>
+            <option value="Sunset Glow">Sunset Glow</option>
+            <option value="Randomized">Randomized</option>
+        </select>
+        <br>
+        <div class="attr-radios">
+            <label><input type="radio" name="squareAttr" value="squareCount" checked>COUNT</label>
+            <label><input type="radio" name="squareAttr" value="squareScale">SCALE</label>
+            <label><input type="radio" name="squareAttr" value="squarePosition">POSITION</label>
+            <label><input type="radio" name="squareAttr" value="squareOpacity">OPACITY</label>
+        </div>
+        <br>
+        <input type="range" class="attr" id="squareCount" min="1" max="200" step="1" value="8">
+        <input type="range" class="attr" id="squareScale" min=".05" max="2" step=".01" value="1">
+        <input type="range" class="attr" id="squarePosition" min="1" max="600" step="10" value="200">
+        <input type="range" class="attr" id="squareOpacity" min="0" max="1" step="0.05" value="1">
+        <br>
+    </div>
+
+        <!--CIRCLE-->
+    <div class="shape">
+        <label for="circle">Draw Circles</label> 
+        <input type="checkbox" id="circle">
+        <br>
+        <label for="circleColor">Colors</label>
+        <select name="circleColor" id="circleColor">
+            <option value="Cherry Blossom">Cherry Blossom</option>
+            <option value="Blue Lagoon">Blue Lagoon</option>
+            <option value="Sunset Glow">Sunset Glow</option>
+            <option value="Randomized">Randomized</option>
+        </select>
+        <br>
+        <div class="attr-radios">
+            <label><input type="radio" name="circleAttr" value="circleCount" checked>COUNT</label>
+            <label><input type="radio" name="circleAttr" value="circleScale">SCALE</label>
+            <label><input type="radio" name="circleAttr" value="circlePosition">POSITION</label>
+            <label><input type="radio" name="circleAttr" value="circleOpacity">OPACITY</label>
+        </div>
+        <br>
+        <input type="range" class="attr" id="circleCount" min="1" max="200" step="1" value="8">
+        <input type="range" class="attr" id="circleScale" min="25" max="250" step="1" value="100">
+        <input type="range" class="attr" id="circlePosition" min="1" max="600" step="10" value="200">
+        <input type="range" class="attr" id="circleOpacity" min="0" max="1" step="0.05" value="1">
+        <br>
+    </div>
+
+        <!--TRIANGLE-->
+    <div class="shape">
+        <label for="triangle">Draw Triangles</label>
+        <input type="checkbox" id="triangle">
+        <br>
+        <label for="triangleColor">Colors</label>
+        <select name="triangleColor" id="triangleColor">
+            <option value="Cherry Blossom">Cherry Blossom</option>
+            <option value="Blue Lagoon">Blue Lagoon</option>
+            <option value="Sunset Glow">Sunset Glow</option>
+            <option value="Randomized">Randomized</option>
+        </select>
+        <br>
+        <div class="attr-radios">
+            <label><input type="radio" name="triangleAttr" value="triangleCount" checked>COUNT</label>
+            <label><input type="radio" name="triangleAttr" value="triangleScale">SCALE</label>
+            <label><input type="radio" name="triangleAttr" value="trianglePosition">POSITION</label>
+            <label><input type="radio" name="triangleAttr" value="triangleOpacity">OPACITY</label>
+        </div>
+        <br>        
+        <input type="range" class="attr" id="triangleCount" min="1" max="200" step="1" value="8">        
+        <input type="range" class="attr" id="triangleScale" min=".05" max="2.5" step=".1" value="1">
+        <input type="range" class="attr" id="trianglePosition" min="1" max="600" step="10" value="200">
+        <input type="range" class="attr" id="triangleOpacity" min="0" max="1" step="0.05" value="1">
+        <br>
+    </div>
+        
+    </section>
+
+    <div class="buttons">
+        <button id="generate" style="color: #1a1a1a; background: #a1f1ff; font-weight: 600; border: none; border-radius: 4px; padding: 16px; cursor: pointer;">Generate Shapes [1]</button>
+        <button id="record" style="background: #f5f5f5; font-weight: 600; border: none; border-radius: 4px; padding: 16px; cursor: pointer;">Record Canvas [2]</button>
+        <button id="clearCanvas" style="background: #f5f5f5; font-weight: 600; border: none; border-radius: 4px; padding: 16px; cursor: pointer;">Clear Canvas [3]</button>
+        <button id="save" style="background: #f5f5f5; font-weight: 600; border: none; border-radius: 4px; padding: 16px; cursor: pointer;">Save Canvas to Gallery [4]</button>
+        <button id="clearGallery" style="background: #f5f5f5; font-weight: 600; border: none; border-radius: 4px; padding: 16px; cursor: pointer;">Clear Gallery [5]</button>
+    </div>
+
+    <main class="stage">
+        <svg id="canvas" xmlns="http://www.w3.org/2000/svg"></svg>
+
+        <div class="galleryTitle">
+            Gallery
+        </div>
+
+        <div id="gallery"></div>
+    </main>
+
+    
+
+    <script src="assets/js/main.js"></script>
+
+
+</body>
+</html>
